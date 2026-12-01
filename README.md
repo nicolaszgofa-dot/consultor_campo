@@ -38,6 +38,8 @@ flutter test
 | `docs/configurador/` | Especificação do Configurador e pendências técnicas |
 | `packages/roi/` | Cálculo do ROI do retrofit J.Assy (benefícios, payback e comparativo) |
 | `docs/roi/` | Especificação do ROI, a partir da planilha da J.Assy |
+| `packages/referencias/` | Leitura dos dados de referência públicos (IBGE PAM, ZARC, CONAB, NASA POWER) e janelas de plantio do ZARC |
+| `dados/` | Gerador do feed de dados de referência, com o [agrobr](https://github.com/bruno-portfolio/agrobr). Veja [dados/README.md](dados/README.md) |
 | `docs/especificacao-calculos.md` | Regras de cálculo e casos de validação |
 | `docs/base-conhecimento/` | Base técnica com fontes: plantabilidade, estande, CV, singularização, perdas e emergência |
 | `docs/prototipo-web/` | Protótipo HTML das calculadoras (sem Flutter) |

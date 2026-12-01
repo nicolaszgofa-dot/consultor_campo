@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 840" width="1000" height="840">
+<defs>
+ <g id="trator" fill="#FFFFFF" stroke="#75777B" stroke-width="1.5">
+  <rect x="-78" y="22" width="24" height="54" rx="7"/>
+  <rect x="54" y="22" width="24" height="54" rx="7"/>
+  <rect x="-44" y="0" width="88" height="128" rx="20"/>
+  <path d="M-30 14 H30 M-30 26 H30 M-30 38 H30" stroke="#A2A8AD"/>
+  <rect x="-128" y="118" width="44" height="100" rx="10"/>
+  <rect x="84" y="118" width="44" height="100" rx="10"/>
+  <path d="M-128 134 H-84 M-128 150 H-84 M-128 166 H-84 M-128 182 H-84 M-128 198 H-84 M84 134 H128 M84 150 H128 M84 166 H128 M84 182 H128 M84 198 H128" stroke="#A2A8AD"/>
+  <path d="M-84 112 Q-84 104 -76 104 H76 Q84 104 84 112 V214 Q84 224 74 224 H-74 Q-84 224 -84 214 Z"/>
+  <rect x="-62" y="118" width="124" height="88" rx="10"/>
+  <text x="0" y="166" font-family="Barlow, Arial, sans-serif" font-size="11" font-weight="700" fill="#1D1D1B" stroke="none" text-anchor="middle">MONITOR ISOBUS</text>
+  <rect x="-8" y="224" width="16" height="16" rx="3"/>
+ </g>
+ <g id="linha" fill="#FFFFFF" stroke="#75777B" stroke-width="1.4">
+  <rect x="-10" y="-3" width="20" height="8" rx="2"/>
+  <path d="M-7 5 V30 M7 5 V30" fill="none"/>
+  <rect x="-15" y="30" width="30" height="56" rx="5"/>
+  <circle cx="0" cy="50" r="10"/>
+  <circle cx="0" cy="50" r="3.5"/>
+  <rect x="-25" y="54" width="9" height="30" rx="3"/>
+  <rect x="16" y="54" width="9" height="30" rx="3"/>
+  <path d="M0 86 V98" fill="none"/>
+  <rect x="-15" y="96" width="30" height="5" rx="2"/>
+  <rect x="-17" y="99" width="8" height="20" rx="3"/>
+  <rect x="9" y="99" width="8" height="20" rx="3"/>
+ </g>
+ <g id="motor" fill="#FFFFFF" stroke="#1D1D1B" stroke-width="1.5">
+  <rect x="-15" y="-11" width="30" height="22" rx="4"/>
+  <circle cx="0" cy="0" r="7"/>
+  <path d="M-15 -4 H-24 M-15 4 H-24"/>
+ </g>
+</defs>
+<rect x="0" y="0" width="1000" height="840" fill="#FFFFFF"/>
+<use xlink:href="#trator" href="#trator" transform="translate(500 20)"/>
+<path d="M500 250 L360 372 M500 250 L640 372 M382 372 L500 268 L618 372" fill="none" stroke="#75777B" stroke-width="3" stroke-linejoin="round"/>
+<rect x="250" y="430" width="30" height="96" rx="8" fill="#FFFFFF" stroke="#75777B" stroke-width="1.5"/>
+<rect x="720" y="430" width="30" height="96" rx="8" fill="#FFFFFF" stroke="#75777B" stroke-width="1.5"/>
+<path d="M280 478 H320 M680 478 H720" stroke="#75777B" stroke-width="3"/>
+<path d="M340.0 578 L95 640" fill="none" stroke="#A2A8AD" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M367.7 578 L165 640" fill="none" stroke="#A2A8AD" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M395.3 578 L235 640" fill="none" stroke="#A2A8AD" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M423.0 578 L305 640" fill="none" stroke="#A2A8AD" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M450.6 578 L375 640" fill="none" stroke="#A2A8AD" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M478.3 578 L445 640" fill="none" stroke="#A2A8AD" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M521.7 578 L555 640" fill="none" stroke="#A2A8AD" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M549.4 578 L625 640" fill="none" stroke="#A2A8AD" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M577.0 578 L695 640" fill="none" stroke="#A2A8AD" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M604.7 578 L765 640" fill="none" stroke="#A2A8AD" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M632.3 578 L835 640" fill="none" stroke="#A2A8AD" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M660.0 578 L905 640" fill="none" stroke="#A2A8AD" stroke-width="1" stroke-dasharray="4 3"/>
+<rect x="320" y="384" width="360" height="96" rx="16" fill="#FFFFFF" stroke="#75777B" stroke-width="1.5"/><text x="500" y="436" font-family="Barlow, Arial, sans-serif" font-size="11" font-weight="600" fill="#75777B" text-anchor="middle" font-style="italic">CAIXA CENTRAL – ADUBO</text>
+<rect x="320" y="482" width="360" height="96" rx="16" fill="#FFFFFF" stroke="#75777B" stroke-width="1.5"/><text x="500" y="534" font-family="Barlow, Arial, sans-serif" font-size="11" font-weight="600" fill="#75777B" text-anchor="middle" font-style="italic">CAIXA CENTRAL – SEMENTE</text>
+<rect x="50" y="640" width="900" height="14" rx="3" fill="#FFFFFF" stroke="#75777B" stroke-width="1.5"/>
+<use xlink:href="#motor" href="#motor" transform="translate(362 452)"/>
+<path d="M346 420 L356 441" fill="none" stroke="#2AA437" stroke-width="1.2" stroke-dasharray="3 3"/><rect x="336" y="403" width="20" height="18" fill="#FFFFFF"/><text x="346" y="417" font-family="Barlow, Arial, sans-serif" font-size="17" font-weight="700" fill="#2AA437" text-anchor="middle">11</text>
+<path d="M380 420 L370 441" fill="none" stroke="#2AA437" stroke-width="1.2" stroke-dasharray="3 3"/><rect x="370" y="403" width="20" height="18" fill="#FFFFFF"/><text x="380" y="417" font-family="Barlow, Arial, sans-serif" font-size="17" font-weight="700" fill="#2AA437" text-anchor="middle">2</text>
+<path d="M326 466 L336 456" fill="none" stroke="#2AA437" stroke-width="1.2" stroke-dasharray="3 3"/><rect x="316" y="449" width="20" height="18" fill="#FFFFFF"/><text x="326" y="463" font-family="Barlow, Arial, sans-serif" font-size="17" font-weight="700" fill="#2AA437" text-anchor="middle">12</text>
+<text x="386" y="456" font-family="Barlow, Arial, sans-serif" font-size="11" font-weight="600" fill="#1D1D1B" text-anchor="start">Motor hidráulico</text>
+<rect x="651" y="524" width="18" height="12" rx="2" fill="#FFFFFF" stroke="#1D1D1B" stroke-width="1.5"/>
+<path d="M636 560 L652 534" fill="none" stroke="#2AA437" stroke-width="1.2" stroke-dasharray="3 3"/><rect x="626" y="543" width="20" height="18" fill="#FFFFFF"/><text x="636" y="557" font-family="Barlow, Arial, sans-serif" font-size="17" font-weight="700" fill="#2AA437" text-anchor="middle">8</text>
+<rect x="392" y="316" width="74" height="40" rx="4" fill="#FFFFFF" stroke="#1D1D1B" stroke-width="1.5"/><text x="429" y="333" font-family="Barlow, Arial, sans-serif" font-size="10" font-weight="700" fill="#1D1D1B" text-anchor="middle">Alternador</text><text x="429" y="346" font-family="Barlow, Arial, sans-serif" font-size="10" font-weight="700" fill="#1D1D1B" text-anchor="middle">Hidráulico</text>
+<path d="M374 320 L392 330" fill="none" stroke="#2AA437" stroke-width="1.2" stroke-dasharray="3 3"/><rect x="364" y="303" width="20" height="18" fill="#FFFFFF"/><text x="374" y="317" font-family="Barlow, Arial, sans-serif" font-size="17" font-weight="700" fill="#2AA437" text-anchor="middle">6</text>
+<rect x="530" y="318" width="36" height="26" rx="3" fill="#1D1D1B"/><text x="548" y="335" font-family="Barlow, Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">ECU</text>
+<path d="M590 322 L566 328" fill="none" stroke="#2AA437" stroke-width="1.2" stroke-dasharray="3 3"/><rect x="580" y="305" width="20" height="18" fill="#FFFFFF"/><text x="590" y="319" font-family="Barlow, Arial, sans-serif" font-size="17" font-weight="700" fill="#2AA437" text-anchor="middle">8</text>
+<path d="M494 262 L494 300 L542 300 L542 318" fill="none" stroke="#1D1D1B" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M508 262 L508 290 L556 290 L556 318" fill="none" stroke="#1D1D1B" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M470 294 L494 285" fill="none" stroke="#2AA437" stroke-width="1.2" stroke-dasharray="3 3"/><rect x="460" y="277" width="20" height="18" fill="#FFFFFF"/><text x="470" y="291" font-family="Barlow, Arial, sans-serif" font-size="17" font-weight="700" fill="#2AA437" text-anchor="middle">7</text>
+<path d="M548 266 L508 270" fill="none" stroke="#2AA437" stroke-width="1.2" stroke-dasharray="3 3"/><rect x="538" y="249" width="20" height="18" fill="#FFFFFF"/><text x="548" y="263" font-family="Barlow, Arial, sans-serif" font-size="17" font-weight="700" fill="#2AA437" text-anchor="middle">10</text>
+<path d="M429 356 L429 366 L300 366 L300 662" fill="none" stroke="#1D1D1B" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M548 344 L548 366 L700 366 L700 662" fill="none" stroke="#1D1D1B" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M429 366 L548 366" fill="none" stroke="#1D1D1B" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M318 608 L300 600" fill="none" stroke="#2AA437" stroke-width="1.2" stroke-dasharray="3 3"/><rect x="308" y="591" width="20" height="18" fill="#FFFFFF"/><text x="318" y="605" font-family="Barlow, Arial, sans-serif" font-size="17" font-weight="700" fill="#2AA437" text-anchor="middle">5</text>
+<path d="M682 608 L700 600" fill="none" stroke="#2AA437" stroke-width="1.2" stroke-dasharray="3 3"/><rect x="672" y="591" width="20" height="18" fill="#FFFFFF"/><text x="682" y="605" font-family="Barlow, Arial, sans-serif" font-size="17" font-weight="700" fill="#2AA437" text-anchor="middle">5</text>
+<use xlink:href="#linha" href="#linha" transform="translate(95 654)"/>
+<use xlink:href="#linha" href="#linha" transform="translate(165 654)"/>
+<use xlink:href="#linha" href="#linha" transform="translate(235 654)"/>
+<use xlink:href="#linha" href="#linha" transform="translate(305 654)"/>
+<use xlink:href="#linha" href="#linha" transform="translate(375 654)"/>
+<use xlink:href="#linha" href="#linha" transform="translate(445 654)"/>
+<path d="M77 662 L463 662" fill="none" stroke="#1D1D1B" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="77" cy="662" r="3.2" fill="#FFFFFF" stroke="#1D1D1B" stroke-width="1.5"/>
+<circle cx="463" cy="662" r="3.2" fill="#FFFFFF" stroke="#1D1D1B" stroke-width="1.5"/>
+<path d="M200 662 L200 674" fill="none" stroke="#1D1D1B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M95 674 L305 674" fill="none" stroke="#1D1D1B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M95 674 L95 688" fill="none" stroke="#1D1D1B" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M165 674 L165 688" fill="none" stroke="#1D1D1B" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M235 674 L235 688" fill="none" stroke="#1D1D1B" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M305 674 L305 688" fill="none" stroke="#1D1D1B" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M375 662 L375 688" fill="none" stroke="#1D1D1B" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M445 662 L445 688" fill="none" stroke="#1D1D1B" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M222 634 L206 674" fill="none" stroke="#2AA437" stroke-width="1.2" stroke-dasharray="3 3"/><rect x="212" y="617" width="20" height="18" fill="#FFFFFF"/><text x="222" y="631" font-family="Barlow, Arial, sans-serif" font-size="17" font-weight="700" fill="#2AA437" text-anchor="middle">4</text>
+<path d="M395 634 L377 678" fill="none" stroke="#2AA437" stroke-width="1.2" stroke-dasharray="3 3"/><rect x="385" y="617" width="20" height="18" fill="#FFFFFF"/><text x="395" y="631" font-family="Barlow, Arial, sans-serif" font-size="17" font-weight="700" fill="#2AA437" text-anchor="middle">3</text>
+<path d="M465 634 L447 678" fill="none" stroke="#2AA437" stroke-width="1.2" stroke-dasharray="3 3"/><rect x="455" y="617" width="20" height="18" fill="#FFFFFF"/><text x="465" y="631" font-family="Barlow, Arial, sans-serif" font-size="17" font-weight="700" fill="#2AA437" text-anchor="middle">3</text>
+<use xlink:href="#linha" href="#linha" transform="translate(555 654)"/>
+<use xlink:href="#linha" href="#linha" transform="translate(625 654)"/>
+<use xlink:href="#linha" href="#linha" transform="translate(695 654)"/>
+<use xlink:href="#linha" href="#linha" transform="translate(765 654)"/>
+<use xlink:href="#linha" href="#linha" transform="translate(835 654)"/>
+<use xlink:href="#linha" href="#linha" transform="translate(905 654)"/>
+<path d="M537 662 L923 662" fill="none" stroke="#1D1D1B" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="537" cy="662" r="3.2" fill="#FFFFFF" stroke="#1D1D1B" stroke-width="1.5"/>
+<circle cx="923" cy="662" r="3.2" fill="#FFFFFF" stroke="#1D1D1B" stroke-width="1.5"/>
+<path d="M660 662 L660 674" fill="none" stroke="#1D1D1B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M555 674 L765 674" fill="none" stroke="#1D1D1B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M555 674 L555 688" fill="none" stroke="#1D1D1B" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M625 674 L625 688" fill="none" stroke="#1D1D1B" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M695 674 L695 688" fill="none" stroke="#1D1D1B" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M765 674 L765 688" fill="none" stroke="#1D1D1B" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M835 662 L835 688" fill="none" stroke="#1D1D1B" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M905 662 L905 688" fill="none" stroke="#1D1D1B" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M682 634 L666 674" fill="none" stroke="#2AA437" stroke-width="1.2" stroke-dasharray="3 3"/><rect x="672" y="617" width="20" height="18" fill="#FFFFFF"/><text x="682" y="631" font-family="Barlow, Arial, sans-serif" font-size="17" font-weight="700" fill="#2AA437" text-anchor="middle">4</text>
+<path d="M855 634 L837 678" fill="none" stroke="#2AA437" stroke-width="1.2" stroke-dasharray="3 3"/><rect x="845" y="617" width="20" height="18" fill="#FFFFFF"/><text x="855" y="631" font-family="Barlow, Arial, sans-serif" font-size="17" font-weight="700" fill="#2AA437" text-anchor="middle">3</text>
+<path d="M925 634 L907 678" fill="none" stroke="#2AA437" stroke-width="1.2" stroke-dasharray="3 3"/><rect x="915" y="617" width="20" height="18" fill="#FFFFFF"/><text x="925" y="631" font-family="Barlow, Arial, sans-serif" font-size="17" font-weight="700" fill="#2AA437" text-anchor="middle">3</text>
+<rect x="899" y="621" width="26" height="10" rx="2" fill="#FFFFFF" stroke="#1D1D1B" stroke-width="1.5"/><circle cx="930" cy="626" r="6" fill="#FFFFFF" stroke="#1D1D1B" stroke-width="1.5"/>
+<path d="M940 612 L930 622" fill="none" stroke="#2AA437" stroke-width="1.2" stroke-dasharray="3 3"/><rect x="930" y="595" width="20" height="18" fill="#FFFFFF"/><text x="940" y="609" font-family="Barlow, Arial, sans-serif" font-size="17" font-weight="700" fill="#2AA437" text-anchor="middle">9</text>
+<path d="M60 790 H480" stroke="#2AA437" stroke-width="1.5" stroke-dasharray="5 4"/><text x="270" y="814" font-family="Barlow, Arial, sans-serif" font-size="17" font-weight="700" fill="#2AA437" text-anchor="middle">1</text>
+<path d="M520 790 H940" stroke="#2AA437" stroke-width="1.5" stroke-dasharray="5 4"/><text x="730" y="814" font-family="Barlow, Arial, sans-serif" font-size="17" font-weight="700" fill="#2AA437" text-anchor="middle">1</text>
+</svg>

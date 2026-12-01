@@ -2,12 +2,14 @@ import 'package:flutter/material.dart';
 
 import 'avaliacao/avaliacao_hub_page.dart';
 import 'configurador/configurador_page.dart';
+import 'mercado/mercado_page.dart';
 import 'roi/roi_page.dart';
+import 'ui/icones_modulos.dart';
 
 class Funcionalidade {
   final String titulo;
   final String descricao;
-  final IconData icone;
+  final IconeModulo icone;
 
   /// Tela que a funcionalidade abre. Nula = ainda em breve.
   final Widget Function()? tela;
@@ -27,44 +29,45 @@ final funcionalidades = <Funcionalidade>[
   Funcionalidade(
     titulo: 'Avaliação de plantio',
     descricao: 'Plantio, fertilizante e emergência',
-    icone: Icons.straighten,
+    icone: IconeModulo.plantio,
     tela: () => const AvaliacaoHubPage(),
   ),
   Funcionalidade(
     titulo: 'Configurador',
     descricao: 'Configuração do equipamento para cada cliente',
-    icone: Icons.tune,
+    icone: IconeModulo.configurador,
     tela: () => const ConfiguradorPage(),
   ),
   Funcionalidade(
     titulo: 'ROI',
     descricao: 'Retorno do investimento para o produtor',
-    icone: Icons.trending_up,
+    icone: IconeModulo.roi,
     tela: () => const RoiPage(),
   ),
-  const Funcionalidade(
+  Funcionalidade(
     titulo: 'Mercado',
     descricao: 'Cotações e informações do mercado agrícola',
-    icone: Icons.show_chart,
+    icone: IconeModulo.mercado,
+    tela: () => const MercadoPage(),
   ),
   const Funcionalidade(
     titulo: 'Playbook',
     descricao: 'Roteiro da visita e argumentos para o cliente',
-    icone: Icons.assignment_outlined,
+    icone: IconeModulo.playbook,
   ),
   const Funcionalidade(
     titulo: 'Conceito',
     descricao: 'Conceitos técnicos por trás das tecnologias J.Assy',
-    icone: Icons.lightbulb_outline,
+    icone: IconeModulo.conceito,
   ),
   const Funcionalidade(
     titulo: 'Material técnico',
     descricao: 'Catálogos, manuais e fichas técnicas',
-    icone: Icons.menu_book_outlined,
+    icone: IconeModulo.materialTecnico,
   ),
   const Funcionalidade(
     titulo: 'Relatórios',
     descricao: 'Avaliações salvas e relatórios enviados',
-    icone: Icons.description_outlined,
+    icone: IconeModulo.relatorios,
   ),
 ];

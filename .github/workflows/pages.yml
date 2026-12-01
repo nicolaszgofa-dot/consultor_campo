@@ -3,6 +3,9 @@ name: Publicar no GitHub Pages
 on:
   push:
     branches: [main]
+  # Toda segunda, 6h de Brasília: atualiza os dados de referência.
+  schedule:
+    - cron: "0 9 * * 1"
   workflow_dispatch:
 
 permissions:
@@ -35,6 +38,40 @@ jobs:
         run: |
           flutter pub get
           flutter build web --release --base-href "/${{ github.event.repository.name }}/"
+
+      # Dados de referência (dados/README.md). Se a geração falhar, publica o
+      # feed que já está no ar, para o app não ficar sem referências.
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: dados/requirements.txt
+
+      - name: Gerar dados de referência
+        id: dados
+        continue-on-error: true
+        timeout-minutes: 60
+        run: |
+          pip install -r dados/requirements.txt
+          python dados/gerar_referencias.py --saida app/build/web/dados
+
+      - name: Reaproveitar dados publicados
+        if: steps.dados.outcome != 'success'
+        env:
+          SITE: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/dados
+        run: |
+          set -e
+          destino=app/build/web/dados
+          rm -rf "$destino" && mkdir -p "$destino/uf"
+          if ! curl -fsSL "$SITE/indice.json" -o "$destino/indice.json"; then
+            echo "::warning::Sem dados de referência publicados; o app abre sem eles."
+            rm -rf "$destino"
+            exit 0
+          fi
+          for uf in $(python -c "import json,sys; print(' '.join(json.load(open(sys.argv[1]))['ufs']))" "$destino/indice.json"); do
+            curl -fsSL "$SITE/uf/$uf.json" -o "$destino/uf/$uf.json"
+          done
+          echo "::warning::Geração falhou; publicados os dados anteriores."
 
       - uses: actions/upload-pages-artifact@v3
         with:
